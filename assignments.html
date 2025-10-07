@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignments - EduPortal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>EduPortal</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="grades.html">Grades</a></li>
+                    <li><a href="assignments.html">Assignments</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <span>Welcome, Student</span>
+                <a href="profile.html">Profile</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <nav class="sidebar-nav">
+                        <ul>
+                            <li><a href="index.html">Dashboard</a></li>
+                            <li><a href="my-courses.html">My Courses</a></li>
+                            <li><a href="course-catalog.html">Course Catalog</a></li>
+                            <li><a href="grades.html">Grades & Transcripts</a></li>
+                            <li><a href="assignments.html" class="active">Assignments</a></li>
+                            <li><a href="calendar.html">Calendar</a></li>
+                            <li><a href="library.html">Library</a></li>
+                            <li><a href="messages.html">Messages</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <!-- Main Content Area -->
+                <section class="content">
+                    <div class="page-header">
+                        <h2>Assignments</h2>
+                        <p>Track and submit your course assignments</p>
+                    </div>
+
+                    <!-- Assignment Filters -->
+                    <div class="assignment-filters">
+                        <div class="filter-group">
+                            <label for="status-filter">Status:</label>
+                            <select id="status-filter" class="filter-select">
+                                <option value="all">All Assignments</option>
+                                <option value="pending">Pending</option>
+                                <option value="submitted">Submitted</option>
+                                <option value="graded">Graded</option>
+                                <option value="overdue">Overdue</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="course-filter">Course:</label>
+                            <select id="course-filter" class="filter-select">
+                                <option value="all">All Courses</option>
+                                <option value="cs101">CS101 - Computer Science</option>
+                                <option value="math201">MATH201 - Calculus I</option>
+                                <option value="cs301">CS301 - Data Structures</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="due-date-filter">Due Date:</label>
+                            <select id="due-date-filter" class="filter-select">
+                                <option value="all">All Dates</option>
+                                <option value="this-week">This Week</option>
+                                <option value="next-week">Next Week</option>
+                                <option value="this-month">This Month</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Assignment List -->
+                    <div class="assignments-list">
+                        <div class="assignment-item pending">
+                            <div class="assignment-header">
+                                <h3>Programming Assignment 3</h3>
+                                <span class="assignment-course">CS101 - Computer Science</span>
+                                <span class="assignment-status pending">Pending</span>
+                            </div>
+                            <div class="assignment-details">
+                                <p><strong>Description:</strong> Implement a binary search tree with insertion, deletion, and traversal operations.</p>
+                                <div class="assignment-meta">
+                                    <span class="due-date"><strong>Due:</strong> Dec 15, 2024 at 11:59 PM</span>
+                                    <span class="points"><strong>Points:</strong> 100</span>
+                                    <span class="instructor"><strong>Instructor:</strong> Dr. Smith</span>
+                                </div>
+                                <div class="assignment-files">
+                                    <h4>Attached Files:</h4>
+                                    <ul>
+                                        <li><a href="#">assignment3.pdf</a></li>
+                                        <li><a href="#">sample_code.java</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="assignment-actions">
+                                <button class="btn btn-primary">Submit Assignment</button>
+                                <button class="btn btn-secondary">View Details</button>
+                            </div>
+                        </div>
+
+                        <div class="assignment-item submitted">
+                            <div class="assignment-header">
+                                <h3>Calculus Problem Set 5</h3>
+                                <span class="assignment-course">MATH201 - Calculus I</span>
+                                <span class="assignment-status submitted">Submitted</span>
+                            </div>
+                            <div class="assignment-details">
+                                <p><strong>Description:</strong> Solve problems on derivatives and applications.</p>
+                                <div class="assignment-meta">
+                                    <span class="due-date"><strong>Due:</strong> Dec 10, 2024 at 11:59 PM</span>
+                                    <span class="points"><strong>Points:</strong> 50</span>
+                                    <span class="instructor"><strong>Instructor:</strong> Prof. Johnson</span>
+                                </div>
+                                <div class="submission-info">
+                                    <p><strong>Submitted:</strong> Dec 9, 2024 at 3:45 PM</p>
+                                    <p><strong>Files:</strong> problem_set5.pdf</p>
+                                </div>
+                            </div>
+                            <div class="assignment-actions">
+                                <button class="btn btn-secondary">View Submission</button>
+                                <button class="btn btn-secondary">Download Files</button>
+                            </div>
+                        </div>
+
+                        <div class="assignment-item graded">
+                            <div class="assignment-header">
+                                <h3>Data Structures Lab 2</h3>
+                                <span class="assignment-course">CS301 - Data Structures</span>
+                                <span class="assignment-status graded">Graded</span>
+                            </div>
+                            <div class="assignment-details">
+                                <p><strong>Description:</strong> Implement and test various sorting algorithms.</p>
+                                <div class="assignment-meta">
+                                    <span class="due-date"><strong>Due:</strong> Dec 5, 2024 at 11:59 PM</span>
+                                    <span class="points"><strong>Points:</strong> 75</span>
+                                    <span class="instructor"><strong>Instructor:</strong> Dr. Brown</span>
+                                </div>
+                                <div class="grade-info">
+                                    <p><strong>Grade:</strong> <span class="grade A">A- (92/100)</span></p>
+                                    <p><strong>Feedback:</strong> Excellent implementation! Good use of comments and efficient algorithms.</p>
+                                </div>
+                            </div>
+                            <div class="assignment-actions">
+                                <button class="btn btn-secondary">View Feedback</button>
+                                <button class="btn btn-secondary">Download Files</button>
+                            </div>
+                        </div>
+
+                        <div class="assignment-item overdue">
+                            <div class="assignment-header">
+                                <h3>Physics Lab Report</h3>
+                                <span class="assignment-course">PHYS101 - Physics I</span>
+                                <span class="assignment-status overdue">Overdue</span>
+                            </div>
+                            <div class="assignment-details">
+                                <p><strong>Description:</strong> Write a comprehensive lab report on pendulum motion experiment.</p>
+                                <div class="assignment-meta">
+                                    <span class="due-date"><strong>Due:</strong> Dec 8, 2024 at 11:59 PM</span>
+                                    <span class="points"><strong>Points:</strong> 100</span>
+                                    <span class="instructor"><strong>Instructor:</strong> Dr. Wilson</span>
+                                </div>
+                                <div class="overdue-notice">
+                                    <p><strong>⚠️ This assignment is overdue!</strong> Late submissions may incur penalties.</p>
+                                </div>
+                            </div>
+                            <div class="assignment-actions">
+                                <button class="btn btn-warning">Submit Late</button>
+                                <button class="btn btn-secondary">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Assignment Statistics -->
+                    <div class="assignment-stats">
+                        <div class="stat-card">
+                            <h3>Assignment Overview</h3>
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <span class="stat-number">12</span>
+                                    <span class="stat-label">Total Assignments</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">3</span>
+                                    <span class="stat-label">Pending</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">7</span>
+                                    <span class="stat-label">Submitted</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">2</span>
+                                    <span class="stat-label">Graded</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="course-catalog.html">Course Catalog</a></li>
+                        <li><a href="library.html">Library</a></li>
+                        <li><a href="calendar.html">Academic Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: support@eduportal.edu</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduPortal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

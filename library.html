@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Resources - EduPortal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>EduPortal</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="grades.html">Grades</a></li>
+                    <li><a href="assignments.html">Assignments</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <span>Welcome, Student</span>
+                <a href="profile.html">Profile</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <nav class="sidebar-nav">
+                        <ul>
+                            <li><a href="index.html">Dashboard</a></li>
+                            <li><a href="my-courses.html">My Courses</a></li>
+                            <li><a href="course-catalog.html">Course Catalog</a></li>
+                            <li><a href="grades.html">Grades & Transcripts</a></li>
+                            <li><a href="assignments.html">Assignments</a></li>
+                            <li><a href="calendar.html">Calendar</a></li>
+                            <li><a href="library.html" class="active">Library</a></li>
+                            <li><a href="messages.html">Messages</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <!-- Main Content Area -->
+                <section class="content">
+                    <div class="page-header">
+                        <h2>Library Resources</h2>
+                        <p>Access digital resources, books, and research materials</p>
+                    </div>
+
+                    <!-- Library Search -->
+                    <div class="library-search">
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search books, articles, journals..." class="search-input">
+                            <button class="btn btn-primary">Search</button>
+                        </div>
+                        <div class="search-filters">
+                            <select class="filter-select">
+                                <option value="all">All Resources</option>
+                                <option value="books">Books</option>
+                                <option value="articles">Articles</option>
+                                <option value="journals">Journals</option>
+                                <option value="databases">Databases</option>
+                            </select>
+                            <select class="filter-select">
+                                <option value="all">All Subjects</option>
+                                <option value="computer-science">Computer Science</option>
+                                <option value="mathematics">Mathematics</option>
+                                <option value="physics">Physics</option>
+                                <option value="chemistry">Chemistry</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Quick Access -->
+                    <div class="quick-access">
+                        <h3>Quick Access</h3>
+                        <div class="access-grid">
+                            <div class="access-item">
+                                <h4>Digital Books</h4>
+                                <p>Access e-books and digital textbooks</p>
+                                <button class="btn btn-primary">Browse</button>
+                            </div>
+                            <div class="access-item">
+                                <h4>Research Databases</h4>
+                                <p>Academic databases and journals</p>
+                                <button class="btn btn-primary">Access</button>
+                            </div>
+                            <div class="access-item">
+                                <h4>Study Rooms</h4>
+                                <p>Reserve study rooms and spaces</p>
+                                <button class="btn btn-primary">Reserve</button>
+                            </div>
+                            <div class="access-item">
+                                <h4>Research Help</h4>
+                                <p>Get assistance with research projects</p>
+                                <button class="btn btn-primary">Get Help</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Featured Resources -->
+                    <div class="featured-resources">
+                        <h3>Featured Resources</h3>
+                        <div class="resources-grid">
+                            <div class="resource-card">
+                                <div class="resource-header">
+                                    <h4>Introduction to Algorithms</h4>
+                                    <span class="resource-type">E-Book</span>
+                                </div>
+                                <div class="resource-info">
+                                    <p><strong>Author:</strong> Thomas H. Cormen</p>
+                                    <p><strong>Subject:</strong> Computer Science</p>
+                                    <p><strong>Available:</strong> Online</p>
+                                </div>
+                                <div class="resource-actions">
+                                    <button class="btn btn-primary">Read Online</button>
+                                    <button class="btn btn-secondary">Download</button>
+                                </div>
+                            </div>
+
+                            <div class="resource-card">
+                                <div class="resource-header">
+                                    <h4>Calculus: Early Transcendentals</h4>
+                                    <span class="resource-type">E-Book</span>
+                                </div>
+                                <div class="resource-info">
+                                    <p><strong>Author:</strong> James Stewart</p>
+                                    <p><strong>Subject:</strong> Mathematics</p>
+                                    <p><strong>Available:</strong> Online</p>
+                                </div>
+                                <div class="resource-actions">
+                                    <button class="btn btn-primary">Read Online</button>
+                                    <button class="btn btn-secondary">Download</button>
+                                </div>
+                            </div>
+
+                            <div class="resource-card">
+                                <div class="resource-header">
+                                    <h4>Physics for Scientists and Engineers</h4>
+                                    <span class="resource-type">E-Book</span>
+                                </div>
+                                <div class="resource-info">
+                                    <p><strong>Author:</strong> Raymond A. Serway</p>
+                                    <p><strong>Subject:</strong> Physics</p>
+                                    <p><strong>Available:</strong> Online</p>
+                                </div>
+                                <div class="resource-actions">
+                                    <button class="btn btn-primary">Read Online</button>
+                                    <button class="btn btn-secondary">Download</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- My Library -->
+                    <div class="my-library">
+                        <h3>My Library</h3>
+                        <div class="library-tabs">
+                            <button class="tab-btn active" data-tab="borrowed">Borrowed Items</button>
+                            <button class="tab-btn" data-tab="favorites">Favorites</button>
+                            <button class="tab-btn" data-tab="history">History</button>
+                        </div>
+
+                        <div class="tab-content active" id="borrowed">
+                            <div class="borrowed-items">
+                                <div class="item-card">
+                                    <div class="item-info">
+                                        <h4>Data Structures and Algorithms in Java</h4>
+                                        <p><strong>Author:</strong> Robert Lafore</p>
+                                        <p><strong>Due Date:</strong> Dec 20, 2024</p>
+                                        <p><strong>Status:</strong> <span class="status active">Active</span></p>
+                                    </div>
+                                    <div class="item-actions">
+                                        <button class="btn btn-primary">Read Online</button>
+                                        <button class="btn btn-secondary">Renew</button>
+                                    </div>
+                                </div>
+
+                                <div class="item-card">
+                                    <div class="item-info">
+                                        <h4>Linear Algebra and Its Applications</h4>
+                                        <p><strong>Author:</strong> David C. Lay</p>
+                                        <p><strong>Due Date:</strong> Dec 18, 2024</p>
+                                        <p><strong>Status:</strong> <span class="status active">Active</span></p>
+                                    </div>
+                                    <div class="item-actions">
+                                        <button class="btn btn-primary">Read Online</button>
+                                        <button class="btn btn-secondary">Renew</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="favorites">
+                            <div class="favorites-list">
+                                <div class="favorite-item">
+                                    <h4>Introduction to Machine Learning</h4>
+                                    <p>Ethem Alpaydin</p>
+                                    <button class="btn btn-secondary">Remove</button>
+                                </div>
+                                <div class="favorite-item">
+                                    <h4>Computer Networks</h4>
+                                    <p>Andrew S. Tanenbaum</p>
+                                    <button class="btn btn-secondary">Remove</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" id="history">
+                            <div class="history-list">
+                                <div class="history-item">
+                                    <h4>Operating System Concepts</h4>
+                                    <p>Returned on Nov 15, 2024</p>
+                                </div>
+                                <div class="history-item">
+                                    <h4>Database System Concepts</h4>
+                                    <p>Returned on Nov 10, 2024</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Library Services -->
+                    <div class="library-services">
+                        <h3>Library Services</h3>
+                        <div class="services-grid">
+                            <div class="service-item">
+                                <h4>Interlibrary Loan</h4>
+                                <p>Request books and articles from other libraries</p>
+                                <button class="btn btn-primary">Request</button>
+                            </div>
+                            <div class="service-item">
+                                <h4>Research Consultation</h4>
+                                <p>Schedule one-on-one research assistance</p>
+                                <button class="btn btn-primary">Schedule</button>
+                            </div>
+                            <div class="service-item">
+                                <h4>Citation Help</h4>
+                                <p>Get help with citations and bibliography</p>
+                                <button class="btn btn-primary">Get Help</button>
+                            </div>
+                            <div class="service-item">
+                                <h4>Library Workshops</h4>
+                                <p>Attend workshops on research skills</p>
+                                <button class="btn btn-primary">View Schedule</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="course-catalog.html">Course Catalog</a></li>
+                        <li><a href="library.html">Library</a></li>
+                        <li><a href="calendar.html">Academic Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: support@eduportal.edu</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduPortal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements - EduPortal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>EduPortal</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="grades.html">Grades</a></li>
+                    <li><a href="assignments.html">Assignments</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <span>Welcome, Student</span>
+                <a href="profile.html">Profile</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <nav class="sidebar-nav">
+                        <ul>
+                            <li><a href="index.html">Dashboard</a></li>
+                            <li><a href="my-courses.html">My Courses</a></li>
+                            <li><a href="course-catalog.html">Course Catalog</a></li>
+                            <li><a href="grades.html">Grades & Transcripts</a></li>
+                            <li><a href="assignments.html">Assignments</a></li>
+                            <li><a href="calendar.html">Calendar</a></li>
+                            <li><a href="library.html">Library</a></li>
+                            <li><a href="messages.html">Messages</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <!-- Main Content Area -->
+                <section class="content">
+                    <div class="page-header">
+                        <h2>Announcements</h2>
+                        <p>Stay updated with important news and updates</p>
+                    </div>
+
+                    <!-- Announcement Filters -->
+                    <div class="announcement-filters">
+                        <div class="filter-group">
+                            <label for="category-filter">Category:</label>
+                            <select id="category-filter" class="filter-select">
+                                <option value="all">All Categories</option>
+                                <option value="academic">Academic</option>
+                                <option value="administrative">Administrative</option>
+                                <option value="events">Events</option>
+                                <option value="emergency">Emergency</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="date-filter">Date Range:</label>
+                            <select id="date-filter" class="filter-select">
+                                <option value="all">All Time</option>
+                                <option value="today">Today</option>
+                                <option value="week">This Week</option>
+                                <option value="month">This Month</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="priority-filter">Priority:</label>
+                            <select id="priority-filter" class="filter-select">
+                                <option value="all">All Priorities</option>
+                                <option value="high">High Priority</option>
+                                <option value="medium">Medium Priority</option>
+                                <option value="low">Low Priority</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Announcements List -->
+                    <div class="announcements-list">
+                        <div class="announcement-item high-priority">
+                            <div class="announcement-header">
+                                <h3>Final Exam Schedule Released</h3>
+                                <div class="announcement-meta">
+                                    <span class="priority high">High Priority</span>
+                                    <span class="category academic">Academic</span>
+                                    <span class="date">Dec 12, 2024</span>
+                                </div>
+                            </div>
+                            <div class="announcement-content">
+                                <p>The final exam schedule for Fall 2024 has been released. Please check your course schedules and plan accordingly. Exams will be held from December 16-20, 2024.</p>
+                                <div class="announcement-attachments">
+                                    <h4>Attachments:</h4>
+                                    <ul>
+                                        <li><a href="#">Final_Exam_Schedule_2024.pdf</a></li>
+                                        <li><a href="#">Exam_Guidelines.pdf</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="announcement-actions">
+                                <button class="btn btn-primary">View Details</button>
+                                <button class="btn btn-secondary">Download Attachments</button>
+                            </div>
+                        </div>
+
+                        <div class="announcement-item medium-priority">
+                            <div class="announcement-header">
+                                <h3>Library Extended Hours During Finals</h3>
+                                <div class="announcement-meta">
+                                    <span class="priority medium">Medium Priority</span>
+                                    <span class="category administrative">Administrative</span>
+                                    <span class="date">Dec 10, 2024</span>
+                                </div>
+                            </div>
+                            <div class="announcement-content">
+                                <p>The university library will be open 24/7 during the final exam period (December 16-20). Study rooms are available for group study sessions.</p>
+                            </div>
+                            <div class="announcement-actions">
+                                <button class="btn btn-primary">View Details</button>
+                            </div>
+                        </div>
+
+                        <div class="announcement-item low-priority">
+                            <div class="announcement-header">
+                                <h3>Holiday Break Information</h3>
+                                <div class="announcement-meta">
+                                    <span class="priority low">Low Priority</span>
+                                    <span class="category administrative">Administrative</span>
+                                    <span class="date">Dec 8, 2024</span>
+                                </div>
+                            </div>
+                            <div class="announcement-content">
+                                <p>The university will be closed from December 21, 2024 to January 2, 2025 for the holiday break. Classes will resume on January 3, 2025.</p>
+                            </div>
+                            <div class="announcement-actions">
+                                <button class="btn btn-primary">View Details</button>
+                            </div>
+                        </div>
+
+                        <div class="announcement-item medium-priority">
+                            <div class="announcement-header">
+                                <h3>Career Fair 2024</h3>
+                                <div class="announcement-meta">
+                                    <span class="priority medium">Medium Priority</span>
+                                    <span class="category events">Events</span>
+                                    <span class="date">Dec 5, 2024</span>
+                                </div>
+                            </div>
+                            <div class="announcement-content">
+                                <p>Join us for the annual Career Fair on January 15, 2025. Over 50 companies will be present to discuss internship and job opportunities.</p>
+                                <div class="event-details">
+                                    <p><strong>Date:</strong> January 15, 2025</p>
+                                    <p><strong>Time:</strong> 10:00 AM - 4:00 PM</p>
+                                    <p><strong>Location:</strong> Student Center</p>
+                                </div>
+                            </div>
+                            <div class="announcement-actions">
+                                <button class="btn btn-primary">Register</button>
+                                <button class="btn btn-secondary">View Details</button>
+                            </div>
+                        </div>
+
+                        <div class="announcement-item high-priority">
+                            <div class="announcement-header">
+                                <h3>System Maintenance Notice</h3>
+                                <div class="announcement-meta">
+                                    <span class="priority high">High Priority</span>
+                                    <span class="category administrative">Administrative</span>
+                                    <span class="date">Dec 3, 2024</span>
+                                </div>
+                            </div>
+                            <div class="announcement-content">
+                                <p>EduPortal will be undergoing scheduled maintenance on December 14, 2024 from 2:00 AM to 6:00 AM. During this time, the system will be unavailable.</p>
+                            </div>
+                            <div class="announcement-actions">
+                                <button class="btn btn-primary">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Announcement Statistics -->
+                    <div class="announcement-stats">
+                        <div class="stat-card">
+                            <h3>Announcement Summary</h3>
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <span class="stat-number">15</span>
+                                    <span class="stat-label">Total Announcements</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">3</span>
+                                    <span class="stat-label">High Priority</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">7</span>
+                                    <span class="stat-label">This Month</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">2</span>
+                                    <span class="stat-label">Unread</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="course-catalog.html">Course Catalog</a></li>
+                        <li><a href="library.html">Library</a></li>
+                        <li><a href="calendar.html">Academic Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: support@eduportal.edu</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduPortal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

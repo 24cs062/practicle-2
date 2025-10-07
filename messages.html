@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - EduPortal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>EduPortal</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="grades.html">Grades</a></li>
+                    <li><a href="assignments.html">Assignments</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <span>Welcome, Student</span>
+                <a href="profile.html">Profile</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <nav class="sidebar-nav">
+                        <ul>
+                            <li><a href="index.html">Dashboard</a></li>
+                            <li><a href="my-courses.html">My Courses</a></li>
+                            <li><a href="course-catalog.html">Course Catalog</a></li>
+                            <li><a href="grades.html">Grades & Transcripts</a></li>
+                            <li><a href="assignments.html">Assignments</a></li>
+                            <li><a href="calendar.html">Calendar</a></li>
+                            <li><a href="library.html">Library</a></li>
+                            <li><a href="messages.html" class="active">Messages</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <!-- Main Content Area -->
+                <section class="content">
+                    <div class="page-header">
+                        <h2>Messages</h2>
+                        <p>Communicate with instructors and classmates</p>
+                    </div>
+
+                    <!-- Message Actions -->
+                    <div class="message-actions">
+                        <button class="btn btn-primary">Compose Message</button>
+                        <div class="message-filters">
+                            <select class="filter-select">
+                                <option value="all">All Messages</option>
+                                <option value="unread">Unread</option>
+                                <option value="sent">Sent</option>
+                                <option value="important">Important</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Messages Layout -->
+                    <div class="messages-layout">
+                        <!-- Message List -->
+                        <div class="message-list">
+                            <div class="message-item unread">
+                                <div class="message-header">
+                                    <h4>Assignment Feedback - CS101</h4>
+                                    <span class="message-time">2 hours ago</span>
+                                </div>
+                                <div class="message-preview">
+                                    <p><strong>From:</strong> Dr. Smith</p>
+                                    <p>Great work on your programming assignment! Your code is well-structured and efficient...</p>
+                                </div>
+                                <div class="message-meta">
+                                    <span class="message-status unread">Unread</span>
+                                    <span class="message-priority high">High Priority</span>
+                                </div>
+                            </div>
+
+                            <div class="message-item">
+                                <div class="message-header">
+                                    <h4>Office Hours Reminder</h4>
+                                    <span class="message-time">1 day ago</span>
+                                </div>
+                                <div class="message-preview">
+                                    <p><strong>From:</strong> Prof. Johnson</p>
+                                    <p>Just a reminder that office hours are tomorrow from 2-4 PM in room 201...</p>
+                                </div>
+                                <div class="message-meta">
+                                    <span class="message-status read">Read</span>
+                                    <span class="message-priority medium">Medium Priority</span>
+                                </div>
+                            </div>
+
+                            <div class="message-item">
+                                <div class="message-header">
+                                    <h4>Study Group Invitation</h4>
+                                    <span class="message-time">2 days ago</span>
+                                </div>
+                                <div class="message-preview">
+                                    <p><strong>From:</strong> Sarah Wilson</p>
+                                    <p>Hi! Would you like to join our study group for the upcoming calculus exam?</p>
+                                </div>
+                                <div class="message-meta">
+                                    <span class="message-status read">Read</span>
+                                    <span class="message-priority low">Low Priority</span>
+                                </div>
+                            </div>
+
+                            <div class="message-item">
+                                <div class="message-header">
+                                    <h4>Course Material Update</h4>
+                                    <span class="message-time">3 days ago</span>
+                                </div>
+                                <div class="message-preview">
+                                    <p><strong>From:</strong> Dr. Brown</p>
+                                    <p>New reading materials have been uploaded for next week's class...</p>
+                                </div>
+                                <div class="message-meta">
+                                    <span class="message-status read">Read</span>
+                                    <span class="message-priority medium">Medium Priority</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Message Content -->
+                        <div class="message-content">
+                            <div class="message-header">
+                                <h3>Assignment Feedback - CS101</h3>
+                                <div class="message-actions">
+                                    <button class="btn btn-secondary">Reply</button>
+                                    <button class="btn btn-secondary">Forward</button>
+                                    <button class="btn btn-secondary">Delete</button>
+                                </div>
+                            </div>
+                            <div class="message-details">
+                                <p><strong>From:</strong> Dr. Smith (dr.smith@university.edu)</p>
+                                <p><strong>To:</strong> John Doe (john.doe@student.edu)</p>
+                                <p><strong>Date:</strong> December 12, 2024 at 2:30 PM</p>
+                                <p><strong>Subject:</strong> Assignment Feedback - CS101</p>
+                            </div>
+                            <div class="message-body">
+                                <p>Dear John,</p>
+                                <p>Great work on your programming assignment! Your code is well-structured and efficient. Here are some specific comments:</p>
+                                <ul>
+                                    <li>Excellent use of comments throughout your code</li>
+                                    <li>Your algorithm implementation is correct and efficient</li>
+                                    <li>Good error handling for edge cases</li>
+                                    <li>Consider adding more test cases for comprehensive coverage</li>
+                                </ul>
+                                <p>Your grade for this assignment is 92/100. Keep up the excellent work!</p>
+                                <p>Best regards,<br>Dr. Smith</p>
+                            </div>
+                            <div class="message-attachments">
+                                <h4>Attachments:</h4>
+                                <ul>
+                                    <li><a href="#">assignment_feedback.pdf</a></li>
+                                    <li><a href="#">grading_rubric.pdf</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Compose Message Modal (Hidden by default) -->
+                    <div class="compose-modal" style="display: none;">
+                        <div class="modal-header">
+                            <h3>Compose Message</h3>
+                            <button class="close-btn">&times;</button>
+                        </div>
+                        <div class="modal-body">
+                            <form class="compose-form">
+                                <div class="form-group">
+                                    <label for="recipient">To:</label>
+                                    <input type="email" id="recipient" name="recipient" placeholder="Enter email address">
+                                </div>
+                                <div class="form-group">
+                                    <label for="subject">Subject:</label>
+                                    <input type="text" id="subject" name="subject" placeholder="Enter subject">
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message:</label>
+                                    <textarea id="message" name="message" rows="10" placeholder="Type your message here..."></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="attachments">Attachments:</label>
+                                    <input type="file" id="attachments" name="attachments" multiple>
+                                </div>
+                                <div class="form-actions">
+                                    <button type="submit" class="btn btn-primary">Send</button>
+                                    <button type="button" class="btn btn-secondary">Save Draft</button>
+                                    <button type="button" class="btn btn-secondary">Cancel</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Message Statistics -->
+                    <div class="message-stats">
+                        <div class="stat-card">
+                            <h3>Message Summary</h3>
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <span class="stat-number">24</span>
+                                    <span class="stat-label">Total Messages</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">3</span>
+                                    <span class="stat-label">Unread</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">8</span>
+                                    <span class="stat-label">This Week</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">2</span>
+                                    <span class="stat-label">High Priority</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="course-catalog.html">Course Catalog</a></li>
+                        <li><a href="library.html">Library</a></li>
+                        <li><a href="calendar.html">Academic Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: support@eduportal.edu</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduPortal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

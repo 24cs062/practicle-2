@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Catalog - EduPortal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>EduPortal</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="grades.html">Grades</a></li>
+                    <li><a href="assignments.html">Assignments</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <span>Welcome, Student</span>
+                <a href="profile.html">Profile</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <nav class="sidebar-nav">
+                        <ul>
+                            <li><a href="index.html">Dashboard</a></li>
+                            <li><a href="my-courses.html">My Courses</a></li>
+                            <li><a href="course-catalog.html" class="active">Course Catalog</a></li>
+                            <li><a href="grades.html">Grades & Transcripts</a></li>
+                            <li><a href="assignments.html">Assignments</a></li>
+                            <li><a href="calendar.html">Calendar</a></li>
+                            <li><a href="library.html">Library</a></li>
+                            <li><a href="messages.html">Messages</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <!-- Main Content Area -->
+                <section class="content">
+                    <div class="page-header">
+                        <h2>Course Catalog</h2>
+                        <p>Browse and enroll in available courses</p>
+                    </div>
+
+                    <!-- Search and Filter Section -->
+                    <div class="search-section">
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search courses..." class="search-input">
+                            <button class="btn btn-primary">Search</button>
+                        </div>
+                        <div class="filter-options">
+                            <select class="filter-select">
+                                <option value="">All Departments</option>
+                                <option value="computer-science">Computer Science</option>
+                                <option value="mathematics">Mathematics</option>
+                                <option value="physics">Physics</option>
+                                <option value="chemistry">Chemistry</option>
+                            </select>
+                            <select class="filter-select">
+                                <option value="">All Levels</option>
+                                <option value="undergraduate">Undergraduate</option>
+                                <option value="graduate">Graduate</option>
+                            </select>
+                            <select class="filter-select">
+                                <option value="">All Semesters</option>
+                                <option value="fall">Fall 2024</option>
+                                <option value="spring">Spring 2024</option>
+                                <option value="summer">Summer 2024</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Course Grid -->
+                    <div class="course-grid">
+                        <div class="course-card">
+                            <div class="course-header">
+                                <h3>Introduction to Computer Science</h3>
+                                <span class="course-code">CS101</span>
+                            </div>
+                            <div class="course-info">
+                                <p class="course-description">Fundamental concepts of computer science and programming.</p>
+                                <div class="course-details">
+                                    <span class="detail-item">Credits: 3</span>
+                                    <span class="detail-item">Level: Undergraduate</span>
+                                    <span class="detail-item">Department: Computer Science</span>
+                                </div>
+                                <div class="course-schedule">
+                                    <p><strong>Schedule:</strong> Mon, Wed, Fri 10:00 AM - 11:00 AM</p>
+                                    <p><strong>Instructor:</strong> Dr. Smith</p>
+                                </div>
+                            </div>
+                            <div class="course-actions">
+                                <button class="btn btn-primary">Enroll</button>
+                                <button class="btn btn-secondary">View Details</button>
+                            </div>
+                        </div>
+
+                        <div class="course-card">
+                            <div class="course-header">
+                                <h3>Calculus I</h3>
+                                <span class="course-code">MATH201</span>
+                            </div>
+                            <div class="course-info">
+                                <p class="course-description">Differential and integral calculus of single variable functions.</p>
+                                <div class="course-details">
+                                    <span class="detail-item">Credits: 4</span>
+                                    <span class="detail-item">Level: Undergraduate</span>
+                                    <span class="detail-item">Department: Mathematics</span>
+                                </div>
+                                <div class="course-schedule">
+                                    <p><strong>Schedule:</strong> Tue, Thu 2:00 PM - 3:30 PM</p>
+                                    <p><strong>Instructor:</strong> Prof. Johnson</p>
+                                </div>
+                            </div>
+                            <div class="course-actions">
+                                <button class="btn btn-primary">Enroll</button>
+                                <button class="btn btn-secondary">View Details</button>
+                            </div>
+                        </div>
+
+                        <div class="course-card">
+                            <div class="course-header">
+                                <h3>Data Structures and Algorithms</h3>
+                                <span class="course-code">CS301</span>
+                            </div>
+                            <div class="course-info">
+                                <p class="course-description">Advanced data structures and algorithm design techniques.</p>
+                                <div class="course-details">
+                                    <span class="detail-item">Credits: 3</span>
+                                    <span class="detail-item">Level: Undergraduate</span>
+                                    <span class="detail-item">Department: Computer Science</span>
+                                </div>
+                                <div class="course-schedule">
+                                    <p><strong>Schedule:</strong> Mon, Wed 1:00 PM - 2:30 PM</p>
+                                    <p><strong>Instructor:</strong> Dr. Brown</p>
+                                </div>
+                            </div>
+                            <div class="course-actions">
+                                <button class="btn btn-primary">Enroll</button>
+                                <button class="btn btn-secondary">View Details</button>
+                            </div>
+                        </div>
+
+                        <div class="course-card">
+                            <div class="course-header">
+                                <h3>Physics I</h3>
+                                <span class="course-code">PHYS101</span>
+                            </div>
+                            <div class="course-info">
+                                <p class="course-description">Mechanics, thermodynamics, and wave motion.</p>
+                                <div class="course-details">
+                                    <span class="detail-item">Credits: 4</span>
+                                    <span class="detail-item">Level: Undergraduate</span>
+                                    <span class="detail-item">Department: Physics</span>
+                                </div>
+                                <div class="course-schedule">
+                                    <p><strong>Schedule:</strong> Tue, Thu 9:00 AM - 10:30 AM</p>
+                                    <p><strong>Instructor:</strong> Dr. Wilson</p>
+                                </div>
+                            </div>
+                            <div class="course-actions">
+                                <button class="btn btn-primary">Enroll</button>
+                                <button class="btn btn-secondary">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="btn btn-secondary" disabled>Previous</button>
+                        <span class="page-numbers">
+                            <button class="page-btn active">1</button>
+                            <button class="page-btn">2</button>
+                            <button class="page-btn">3</button>
+                        </span>
+                        <button class="btn btn-secondary">Next</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="course-catalog.html">Course Catalog</a></li>
+                        <li><a href="library.html">Library</a></li>
+                        <li><a href="calendar.html">Academic Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: support@eduportal.edu</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduPortal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

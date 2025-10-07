@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar - EduPortal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>EduPortal</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="grades.html">Grades</a></li>
+                    <li><a href="assignments.html">Assignments</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <span>Welcome, Student</span>
+                <a href="profile.html">Profile</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <nav class="sidebar-nav">
+                        <ul>
+                            <li><a href="index.html">Dashboard</a></li>
+                            <li><a href="my-courses.html">My Courses</a></li>
+                            <li><a href="course-catalog.html">Course Catalog</a></li>
+                            <li><a href="grades.html">Grades & Transcripts</a></li>
+                            <li><a href="assignments.html">Assignments</a></li>
+                            <li><a href="calendar.html" class="active">Calendar</a></li>
+                            <li><a href="library.html">Library</a></li>
+                            <li><a href="messages.html">Messages</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <!-- Main Content Area -->
+                <section class="content">
+                    <div class="page-header">
+                        <h2>Academic Calendar</h2>
+                        <p>View your schedule, deadlines, and important dates</p>
+                    </div>
+
+                    <!-- Calendar Navigation -->
+                    <div class="calendar-navigation">
+                        <div class="calendar-controls">
+                            <button class="btn btn-secondary">Today</button>
+                            <button class="btn btn-secondary">Previous</button>
+                            <h3>December 2024</h3>
+                            <button class="btn btn-secondary">Next</button>
+                        </div>
+                        <div class="calendar-views">
+                            <button class="view-btn active">Month</button>
+                            <button class="view-btn">Week</button>
+                            <button class="view-btn">Day</button>
+                        </div>
+                    </div>
+
+                    <!-- Calendar Grid -->
+                    <div class="calendar-container">
+                        <div class="calendar-grid">
+                            <!-- Calendar Header -->
+                            <div class="calendar-header">
+                                <div class="day-header">Sun</div>
+                                <div class="day-header">Mon</div>
+                                <div class="day-header">Tue</div>
+                                <div class="day-header">Wed</div>
+                                <div class="day-header">Thu</div>
+                                <div class="day-header">Fri</div>
+                                <div class="day-header">Sat</div>
+                            </div>
+
+                            <!-- Calendar Days -->
+                            <div class="calendar-days">
+                                <!-- Week 1 -->
+                                <div class="day-cell other-month">1</div>
+                                <div class="day-cell other-month">2</div>
+                                <div class="day-cell other-month">3</div>
+                                <div class="day-cell other-month">4</div>
+                                <div class="day-cell other-month">5</div>
+                                <div class="day-cell other-month">6</div>
+                                <div class="day-cell other-month">7</div>
+
+                                <!-- Week 2 -->
+                                <div class="day-cell other-month">8</div>
+                                <div class="day-cell other-month">9</div>
+                                <div class="day-cell other-month">10</div>
+                                <div class="day-cell other-month">11</div>
+                                <div class="day-cell other-month">12</div>
+                                <div class="day-cell other-month">13</div>
+                                <div class="day-cell other-month">14</div>
+
+                                <!-- Week 3 -->
+                                <div class="day-cell other-month">15</div>
+                                <div class="day-cell other-month">16</div>
+                                <div class="day-cell other-month">17</div>
+                                <div class="day-cell other-month">18</div>
+                                <div class="day-cell other-month">19</div>
+                                <div class="day-cell other-month">20</div>
+                                <div class="day-cell other-month">21</div>
+
+                                <!-- Week 4 -->
+                                <div class="day-cell other-month">22</div>
+                                <div class="day-cell other-month">23</div>
+                                <div class="day-cell other-month">24</div>
+                                <div class="day-cell other-month">25</div>
+                                <div class="day-cell other-month">26</div>
+                                <div class="day-cell other-month">27</div>
+                                <div class="day-cell other-month">28</div>
+
+                                <!-- Week 5 -->
+                                <div class="day-cell other-month">29</div>
+                                <div class="day-cell other-month">30</div>
+                                <div class="day-cell">1</div>
+                                <div class="day-cell">2</div>
+                                <div class="day-cell">3</div>
+                                <div class="day-cell">4</div>
+                                <div class="day-cell">5</div>
+
+                                <!-- Week 6 -->
+                                <div class="day-cell">6</div>
+                                <div class="day-cell">7</div>
+                                <div class="day-cell">8</div>
+                                <div class="day-cell">9</div>
+                                <div class="day-cell">10</div>
+                                <div class="day-cell">11</div>
+                                <div class="day-cell">12</div>
+
+                                <!-- Week 7 -->
+                                <div class="day-cell">13</div>
+                                <div class="day-cell">14</div>
+                                <div class="day-cell">15</div>
+                                <div class="day-cell">16</div>
+                                <div class="day-cell">17</div>
+                                <div class="day-cell">18</div>
+                                <div class="day-cell">19</div>
+
+                                <!-- Week 8 -->
+                                <div class="day-cell">20</div>
+                                <div class="day-cell">21</div>
+                                <div class="day-cell">22</div>
+                                <div class="day-cell">23</div>
+                                <div class="day-cell">24</div>
+                                <div class="day-cell">25</div>
+                                <div class="day-cell">26</div>
+
+                                <!-- Week 9 -->
+                                <div class="day-cell">27</div>
+                                <div class="day-cell">28</div>
+                                <div class="day-cell">29</div>
+                                <div class="day-cell">30</div>
+                                <div class="day-cell">31</div>
+                                <div class="day-cell other-month">1</div>
+                                <div class="day-cell other-month">2</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Upcoming Events -->
+                    <div class="upcoming-events">
+                        <h3>Upcoming Events</h3>
+                        <div class="events-list">
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="month">Dec</span>
+                                    <span class="day">15</span>
+                                </div>
+                                <div class="event-details">
+                                    <h4>Programming Assignment 3 Due</h4>
+                                    <p>CS101 - Computer Science</p>
+                                    <span class="event-time">11:59 PM</span>
+                                </div>
+                            </div>
+
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="month">Dec</span>
+                                    <span class="day">16</span>
+                                </div>
+                                <div class="event-details">
+                                    <h4>Final Exam - CS101</h4>
+                                    <p>Introduction to Computer Science</p>
+                                    <span class="event-time">10:00 AM - 12:00 PM</span>
+                                </div>
+                            </div>
+
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="month">Dec</span>
+                                    <span class="day">17</span>
+                                </div>
+                                <div class="event-details">
+                                    <h4>Final Exam - MATH201</h4>
+                                    <p>Calculus I</p>
+                                    <span class="event-time">2:00 PM - 4:00 PM</span>
+                                </div>
+                            </div>
+
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="month">Dec</span>
+                                    <span class="day">18</span>
+                                </div>
+                                <div class="event-details">
+                                    <h4>Final Exam - CS301</h4>
+                                    <p>Data Structures and Algorithms</p>
+                                    <span class="event-time">1:00 PM - 3:00 PM</span>
+                                </div>
+                            </div>
+
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="month">Dec</span>
+                                    <span class="day">20</span>
+                                </div>
+                                <div class="event-details">
+                                    <h4>Semester Ends</h4>
+                                    <p>Fall 2024 Semester</p>
+                                    <span class="event-time">All Day</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Calendar Legend -->
+                    <div class="calendar-legend">
+                        <h3>Legend</h3>
+                        <div class="legend-items">
+                            <div class="legend-item">
+                                <span class="legend-color assignment"></span>
+                                <span>Assignments</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color exam"></span>
+                                <span>Exams</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color class"></span>
+                                <span>Classes</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color event"></span>
+                                <span>Events</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="course-catalog.html">Course Catalog</a></li>
+                        <li><a href="library.html">Library</a></li>
+                        <li><a href="calendar.html">Academic Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: support@eduportal.edu</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduPortal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
